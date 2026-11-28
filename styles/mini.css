@@ -1,0 +1,135 @@
+/* ===== Mini Activities & Cyber Zone ===== */
+.miniActivities,
+.cyberZone {
+  padding: 80px 10%;
+}
+
+.cyberZone {
+  background: var(--bg-soft);
+}
+
+.mini-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.mini-card,
+.quiz-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mini-card h3 {
+  font-size: 22px;
+}
+
+.mini-card p {
+  color: var(--text-muted);
+}
+
+.mini-card input {
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: #fff;
+  font-size: 15px;
+}
+
+.mini-card input:focus {
+  border-color: var(--teal-light);
+}
+
+.mini-card button,
+.quiz-card button {
+  align-self: flex-start;
+}
+
+.mini-output {
+  font-family: var(--font-mono);
+  color: var(--teal-light) !important;
+  min-height: 24px;
+}
+
+/* Password strength bar */
+.strength-bar {
+  height: 8px;
+  background: #1a2222;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#strengthFill {
+  height: 100%;
+  width: 0;
+  background: var(--pink);
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+/* Cyber quiz */
+.quiz-card {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.quiz-question {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff !important;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 10px;
+}
+
+.quiz-options button {
+  background: transparent;
+  border: 1px solid var(--teal);
+  color: var(--text-muted);
+  text-align: left;
+  width: 100%;
+}
+
+.quiz-options button:hover:not(:disabled) {
+  background: var(--teal);
+  color: #fff;
+  border-color: var(--teal);
+  transform: none;
+}
+
+.quiz-options button.correct {
+  background: #1f7a4d;
+  border-color: #1f7a4d;
+  color: #fff;
+}
+
+.quiz-options button.wrong {
+  background: #8a2a2a;
+  border-color: #8a2a2a;
+  color: #fff;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .miniActivities,
+  .cyberZone {
+    padding: 60px 6%;
+  }
+
+  .mini-card,
+  .quiz-card {
+    padding: 22px;
+  }
+}
